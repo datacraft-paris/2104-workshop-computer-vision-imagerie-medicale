@@ -1,4 +1,9 @@
-# Brain MRI Segmentation
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
+
+# LA COMPUTER VISION AU SERVICE DE L’IMAGERIE MÉDICALE : ENJEUX ET APPLICATIONS - 2021/04/22
 
 Welcome to this tutorial !
 
@@ -11,6 +16,12 @@ Please, first clone the repo.
 Then, download the dataset (~2 GB) from https://www.kaggle.com/mateuszbuda/lgg-mri-segmentation and unzip it into the 'data' directory.
 
 The code is written with Python 3.8, and uses a PyTorch implementation of UNet (https://pytorch.org/hub/mateuszbuda_brain-segmentation-pytorch_unet/).
+
+# Table of content
+
+1. [**Requirements**](#requirements)
+2. [**Notebooks**](#notebooks)
+3. [**Colab notebook**](#colab-notebook)
 
 ## Requirements
 
